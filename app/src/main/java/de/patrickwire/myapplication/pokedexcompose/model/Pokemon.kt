@@ -1,4 +1,4 @@
-package de.patrickwire.myapplication.pokedexxml.model
+package de.patrickwire.myapplication.pokedexcompose.model
 
 import java.io.Serializable
 

@@ -1,7 +1,7 @@
-package de.patrickwire.myapplication.pokedexxml.api
+package de.patrickwire.myapplication.pokedexcompose.api
 
-import de.patrickwire.myapplication.pokedexxml.model.Pokemon
-import de.patrickwire.myapplication.pokedexxml.model.PokemonListResponse
+import de.patrickwire.myapplication.pokedexcompose.model.Pokemon
+import de.patrickwire.myapplication.pokedexcompose.model.PokemonListResponse
 import retrofit2.Call
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
