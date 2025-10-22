@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Circle background -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M48,8 A40,40 0 1,1 48,88 A40,40 0 1,1 48,8 Z" />
+
+    <!-- Pokeball design -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M48,8 A40,40 0 0,1 88,48 L8,48 A40,40 0 0,1 48,8 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,8 A40,40 0 0,0 8,48 L88,48 A40,40 0 0,0 48,8 Z" />
+
+    <!-- Center button -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,38 A10,10 0 1,1 48,58 A10,10 0 1,1 48,38 Z" />
+
+    <path
+        android:fillColor="#333333"
+        android:pathData="M48,42 A6,6 0 1,1 48,54 A6,6 0 1,1 48,42 Z" />
+
+    <!-- Center line -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M8,46 L38,46 L38,50 L8,50 Z" />
+
+    <path
+        android:fillColor="#333333"
+        android:pathData="M58,46 L88,46 L88,50 L58,50 Z" />
+</vector>

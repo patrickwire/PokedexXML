@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <!-- Allow HTTPS to PokeAPI -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">pokeapi.co</domain>
+    </domain-config>
+    <!-- Allow HTTPS to GitHub for Pokemon images -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">raw.githubusercontent.com</domain>
+        <domain includeSubdomains="true">github.com</domain>
+    </domain-config>
+</network-security-config>
