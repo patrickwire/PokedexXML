@@ -1,4 +1,4 @@
-# Pokedex XML - Educational Android App
+# Pokedex - Educational Android App
 
 A simple Pokedex app demonstrating the traditional Android development approach using XML layouts and multiple Activities. This project is designed for students learning Android development fundamentals.
 
