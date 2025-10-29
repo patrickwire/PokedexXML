@@ -12,6 +12,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
@@ -25,7 +26,7 @@ import java.util.Locale
 @Composable
 fun PokemonDetailScreen(
     pokemon: Pokemon,
-    onBackClick: () -> Unit
+    onBackClick: () -> Unit = {}
 ) {
     Scaffold(
         topBar = {
@@ -70,7 +71,7 @@ fun PokemonDetailScreen(
             // Pokemon ID
             Text(
                 text = "#${pokemon.id.toString().padStart(3, '0')}",
-                fontSize = 18.sp,
+                fontSize = 80.sp,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center
             )
@@ -182,3 +183,44 @@ fun PokemonDetailScreen(
         }
     }
 }
+
+// Sample data helpers for previews
+private fun getSamplePokemon(
+    id: Int = 25,
+    name: String = "pikachu",
+    types: List<String> = listOf("electric")
+) = Pokemon(
+    id = id,
+    name = name,
+    height = 4,
+    weight = 60,
+    sprites = de.patrickwire.myapplication.pokedexcompose.model.Sprites(
+        front_default = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/$id.png"
+    ),
+    types = types.map { typeName ->
+        de.patrickwire.myapplication.pokedexcompose.model.TypeSlot(
+            type = de.patrickwire.myapplication.pokedexcompose.model.Type(name = typeName)
+        )
+    }
+)
+
+@Preview(name = "Light Mode", showBackground = true)
+@Composable
+private fun PokemonDetailScreenPreviewLight() {
+    de.patrickwire.myapplication.pokedexcompose.ui.theme.PokedexComposeTheme(darkTheme = false) {
+        PokemonDetailScreen(
+            pokemon = getSamplePokemon()
+        )
+    }
+}
+
+@Preview(name = "Dark Mode", showBackground = true, uiMode = android.content.res.Configuration.UI_MODE_NIGHT_YES)
+@Composable
+private fun PokemonDetailScreenPreviewDark() {
+    de.patrickwire.myapplication.pokedexcompose.ui.theme.PokedexComposeTheme(darkTheme = true) {
+        PokemonDetailScreen(
+            pokemon = getSamplePokemon()
+        )
+    }
+}
+
